@@ -1,0 +1,33 @@
+{
+  "username": "alchacas1",
+  "name": "ALCHACAS",
+  "role": "Add your role in profile/config.json",
+  "location": "Add your city and country",
+  "avatar": "profile/avatar.png",
+  "about": [
+    {
+      "message": "Add what you are building now",
+      "date": "Today"
+    },
+    {
+      "message": "Add what you are learning this week",
+      "date": "This week"
+    },
+    {
+      "message": "Add something you shipped recently",
+      "date": "Recently"
+    },
+    {
+      "message": "Add when you started coding",
+      "date": "Since 2024"
+    }
+  ],
+  "stack": [],
+  "projects": [],
+  "links": {
+    "github": "https://github.com/alchacas1",
+    "instagram": "",
+    "linkedin": "",
+    "email": ""
+  }
+}
