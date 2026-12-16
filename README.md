@@ -46,22 +46,30 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/alchacas1/FincaLluviasDelValle">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg">
-      <img src="profile/cards/project-1-light.svg" width="49%" alt="Project 1">
+      <img src="profile/cards/project-1-light.svg" width="49%" alt="Project 1: FincaLluviasDelValle">
     </picture>
+  </a>
+  <a href="https://github.com/alchacas1/registrodeudas">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg">
-      <img src="profile/cards/project-2-light.svg" width="49%" alt="Project 2">
+      <img src="profile/cards/project-2-light.svg" width="49%" alt="Project 2: registrodeudas">
     </picture>
+  </a>
+  <a href="https://github.com/alchacas1/AlchacasGames">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg">
-      <img src="profile/cards/project-3-light.svg" width="49%" alt="Project 3">
+      <img src="profile/cards/project-3-light.svg" width="49%" alt="Project 3: AlchacasGames">
     </picture>
+  </a>
+  <a href="https://github.com/alchacas1/seabattle">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg">
-      <img src="profile/cards/project-4-light.svg" width="49%" alt="Project 4">
+      <img src="profile/cards/project-4-light.svg" width="49%" alt="Project 4: seabattle">
     </picture>
+  </a>
 </p>
 
 <p align="center">
